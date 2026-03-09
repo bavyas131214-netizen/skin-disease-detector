@@ -1,0 +1,6 @@
+dataset/
+*.jpg
+*.png
+*.jpeg
+*.h5
+__pycache__/
